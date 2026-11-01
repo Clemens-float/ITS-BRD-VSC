@@ -117,7 +117,7 @@
   "cmake.ignoreCMakeListsMissing": true,
   "C_Cpp_Runner.msvcBatchPath": "",
   "clangd.arguments": [
-    "--compile-commands-dir=x:\\Programs\\AssemblytestASM\\out\\AssemblytestASM\\ITSboard_Assembly\\Debug"
+    "--compile-commands-dir=c:\\Users\\cleme\\Documents\\Semester 1\\GT.Assembly\\ITS-BRD-VSC\\Programs\\AssemblytestASM\\out\\AssemblytestASM\\ITSboard_Assembly\\Debug"
   ],
   "debug.hideSlowPreLaunchWarning": true,
   "debug.showInStatusBar": "never",
